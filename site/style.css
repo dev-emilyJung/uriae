@@ -144,6 +144,15 @@ footer.foot p { margin: 0; max-width: 46em; }
 .doc th, .doc td { border-bottom: 1px solid var(--rule); padding: 10px 12px 10px 0; text-align: left; vertical-align: top; }
 .doc th { font-weight: 600; }
 
+/* PC: 글 폭을 넓혀 오른쪽 빈칸 줄이기 (한 줄 45자 안팎) · 휴대폰은 그대로 */
+@media (min-width: 761px) {
+  section.part.col { max-width: 820px; }
+  .promise p.big { max-width: none; }
+  .promise ul { max-width: 760px; }
+  .promise .fine { max-width: 46em; }
+  .faq details p { max-width: 41em; }
+}
+
 @media (max-width: 760px) {
   body { font-size: 16px; }
   .top nav { display: none; }
